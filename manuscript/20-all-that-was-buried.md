@@ -2,7 +2,7 @@
 
 The officer at the table with the megaphone was a Hauptsturmführer named Ehlert, a man of thirty-one with a college's worth of certainty in his face and a list in his hand that had been compiled at dawn from the district's registers, and he looked up at Jochen von Brandt with the particular annoyance of a man whose arithmetic has been interrupted by a superior's arrival, and said:
 
-"*Mein Obersturmbannführer*. We are in the middle of an action. The column is from the western quarter — Chłodna, Wolska — the houses are to be cleared, the flank is to be secured, and the名单 —" he corrected himself into German, "— the list is from the register. The register says these people live in a burning quarter. The quarter is being secured. The register is the register."
+"*Mein Obersturmbannführer*. We are in the middle of an action. The column is from the western quarter — Chłodna, Wolska — the houses are to be cleared, the flank is to be secured, and the *wykaz* —" he corrected himself into German, "— the list is from the register. The register says these people live in a burning quarter. The quarter is being secured. The register is the register."
 
 "The register," Jochen said, "is mine."
 
